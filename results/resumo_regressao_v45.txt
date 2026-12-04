@@ -1,0 +1,30 @@
+SAFEPATH RESCUE V4.5 - RESUMO PUBLICO DE REGRESSAO
+
+Versao: V4.5 - cenario domestico
+Responsavel: Jose Erick Santiago
+Estado: APROVADO
+
+RESULTADOS
+- Arquivos Python ativos compilados: 141
+- Backups historicos excluidos da regressao: 28
+- Testes canônicos: 70 aprovados
+- Execucoes amplas Robot Framework: 140 aprovadas
+- Falhas: 0
+- Testes especificos V4.5: aprovados
+- Teste de imports centrais: aprovado
+- Executavel Windows onedir: aprovado
+- Teste externo em computador sem Python: aprovado
+- Controle PS4 no executavel: aprovado
+- Video de contingencia: gravado
+
+ESCOPO VALIDADO
+- Menu com tres missoes
+- Missao 1: Resgate Autonomo
+- Missao 2: Casa de Sinistro Dinamica
+- Missao 3: Operacao Blackout
+- Reinicio, tela cheia e retorno ao menu
+- Fogo, fumaca e escombros
+- Vítimas aleatorias, integridade, macas e estrelas
+
+OBSERVACAO
+Os 70 testes representam o conjunto canônico. A execucao ampla percorreu suites equivalentes e totalizou 140 execucoes, todas aprovadas.
