@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Build
+build/
+build_v45/
+dist/
+dist_v45/
+*.spec
+
+# Test results
+output.xml
+log.html
+report.html
+.pytest_cache/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local packages and historical backups
+SafePath_Rescue_V45_Candidato/
+backup_checkpoint_*/
+*_antes_*.py
+*_backup.py
+*_corrompido_*.py
+*.bak.py
